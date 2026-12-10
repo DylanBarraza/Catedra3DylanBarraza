@@ -1,0 +1,168 @@
+{
+  "centroMedico": {
+    "nombre": "Centro Médico Norte Salud",
+    "eslogan": "Atención médica cercana, rápida y sin filas",
+    "direccion": "Av. Brasil 1420, Antofagasta",
+    "horarioAtencion": "Lunes a sábado, 08:30 a 19:30 hrs"
+  },
+  "especialidades": [
+    {
+      "id": "med-general",
+      "nombre": "Medicina General",
+      "descripcion": "Consultas preventivas, controles de salud y diagnóstico inicial.",
+      "icono": "medkit-outline"
+    },
+    {
+      "id": "pediatria",
+      "nombre": "Pediatría",
+      "descripcion": "Control sano, vacunación y atención integral infantil.",
+      "icono": "happy-outline"
+    },
+    {
+      "id": "dermatologia",
+      "nombre": "Dermatología",
+      "descripcion": "Diagnóstico y tratamiento de afecciones de piel, cabello y uñas.",
+      "icono": "sparkles-outline"
+    },
+    {
+      "id": "traumatologia",
+      "nombre": "Traumatología",
+      "descripcion": "Lesiones deportivas, fracturas y rehabilitación musculoesquelética.",
+      "icono": "fitness-outline"
+    },
+    {
+      "id": "cardiologia",
+      "nombre": "Cardiología",
+      "descripcion": "Evaluación cardiovascular, control de presión y electrocardiogramas.",
+      "icono": "heart-outline"
+    }
+  ],
+  "profesionales": [
+    {
+      "id": "prof-1",
+      "nombre": "Dra. Camila Rojas Fuentes",
+      "especialidadId": "med-general",
+      "especialidad": "Medicina General",
+      "imagen": "https://randomuser.me/api/portraits/women/44.jpg",
+      "descripcion": "Médico cirujano con 9 años de experiencia en atención primaria y medicina preventiva.",
+      "valorConsulta": 22000,
+      "box": "Box 102 - Piso 1",
+      "horariosDisponibles": ["09:00", "10:00", "11:00", "15:00", "16:30"]
+    },
+    {
+      "id": "prof-2",
+      "nombre": "Dr. Matías Herrera Vega",
+      "especialidadId": "med-general",
+      "especialidad": "Medicina General",
+      "imagen": "https://randomuser.me/api/portraits/men/32.jpg",
+      "descripcion": "Especializado en control de enfermedades crónicas, chequeos laborales y derivaciones.",
+      "valorConsulta": 20000,
+      "box": "Box 105 - Piso 1",
+      "horariosDisponibles": ["09:30", "10:30", "12:00", "15:30", "17:00"]
+    },
+    {
+      "id": "prof-3",
+      "nombre": "Dra. Valentina Soto Paredes",
+      "especialidadId": "pediatria",
+      "especialidad": "Pediatría",
+      "imagen": "https://randomuser.me/api/portraits/women/68.jpg",
+      "descripcion": "Pediatra dedicada al seguimiento del desarrollo infantil y enfermedades respiratorias.",
+      "valorConsulta": 30000,
+      "box": "Box 201 - Piso 2",
+      "horariosDisponibles": ["09:00", "10:30", "11:30", "15:00", "16:00"]
+    },
+    {
+      "id": "prof-4",
+      "nombre": "Dr. Sebastián Morales Díaz",
+      "especialidadId": "pediatria",
+      "especialidad": "Pediatría",
+      "imagen": "https://randomuser.me/api/portraits/men/46.jpg",
+      "descripcion": "Atención pediátrica desde recién nacidos hasta adolescentes, con enfoque familiar.",
+      "valorConsulta": 28000,
+      "box": "Box 204 - Piso 2",
+      "horariosDisponibles": ["08:30", "10:00", "12:00", "16:00", "17:30"]
+    },
+    {
+      "id": "prof-5",
+      "nombre": "Dra. Francisca Núñez Castro",
+      "especialidadId": "dermatologia",
+      "especialidad": "Dermatología",
+      "imagen": "https://randomuser.me/api/portraits/women/29.jpg",
+      "descripcion": "Dermatóloga clínica enfocada en acné, dermatitis, alergias cutáneas y control de lunares.",
+      "valorConsulta": 35000,
+      "box": "Box 302 - Piso 3",
+      "horariosDisponibles": ["09:30", "11:00", "12:30", "15:30", "17:00"]
+    },
+    {
+      "id": "prof-6",
+      "nombre": "Dr. Diego Araya Mendoza",
+      "especialidadId": "dermatologia",
+      "especialidad": "Dermatología",
+      "imagen": "https://randomuser.me/api/portraits/men/22.jpg",
+      "descripcion": "Especialista en fotoprotección, patologías de la piel en zonas de alta radiación y cirugía menor.",
+      "valorConsulta": 36000,
+      "box": "Box 304 - Piso 3",
+      "horariosDisponibles": ["10:00", "11:30", "14:30", "16:00", "18:00"]
+    },
+    {
+      "id": "prof-7",
+      "nombre": "Dr. Ignacio Contreras Silva",
+      "especialidadId": "traumatologia",
+      "especialidad": "Traumatología",
+      "imagen": "https://randomuser.me/api/portraits/men/52.jpg",
+      "descripcion": "Traumatólogo especializado en rodilla, tobillo y recuperación de lesiones deportivas.",
+      "valorConsulta": 38000,
+      "box": "Box 208 - Piso 2",
+      "horariosDisponibles": ["09:00", "10:30", "12:00", "15:00", "16:30"]
+    },
+    {
+      "id": "prof-8",
+      "nombre": "Dra. Paula Sepúlveda León",
+      "especialidadId": "traumatologia",
+      "especialidad": "Traumatología",
+      "imagen": "https://randomuser.me/api/portraits/women/54.jpg",
+      "descripcion": "Atención en traumatología de hombro, columna y evaluación de dolores articulares.",
+      "valorConsulta": 37000,
+      "box": "Box 210 - Piso 2",
+      "horariosDisponibles": ["08:30", "10:00", "11:30", "15:30", "17:30"]
+    },
+    {
+      "id": "prof-9",
+      "nombre": "Dr. Rodrigo Espinoza Lagos",
+      "especialidadId": "cardiologia",
+      "especialidad": "Cardiología",
+      "imagen": "https://randomuser.me/api/portraits/men/64.jpg",
+      "descripcion": "Cardiólogo clínico con experiencia en hipertensión, arritmias y chequeos preventivos.",
+      "valorConsulta": 42000,
+      "box": "Box 308 - Piso 3",
+      "horariosDisponibles": ["09:00", "10:00", "11:30", "15:00", "16:30"]
+    },
+    {
+      "id": "prof-10",
+      "nombre": "Dra. Andrea Valenzuela Ortiz",
+      "especialidadId": "cardiologia",
+      "especialidad": "Cardiología",
+      "imagen": "https://randomuser.me/api/portraits/women/63.jpg",
+      "descripcion": "Evaluación integral de riesgo cardiovascular, ecocardiografía y rehabilitación cardíaca.",
+      "valorConsulta": 40000,
+      "box": "Box 310 - Piso 3",
+      "horariosDisponibles": ["09:30", "11:00", "12:30", "15:30", "17:00"]
+    }
+  ],
+  "reservasIniciales": [
+    {
+      "id": "res-inicial-1",
+      "profesionalId": "prof-1",
+      "profesionalNombre": "Dra. Camila Rojas Fuentes",
+      "especialidad": "Medicina General",
+      "valorConsulta": 22000,
+      "box": "Box 102 - Piso 1",
+      "fecha": "2026-12-15",
+      "horario": "10:00",
+      "pacienteNombre": "Dylan Barraza",
+      "pacienteRut": "21.852.572-5",
+      "motivo": "Control médico preventivo anual",
+      "creadaEn": "2026-12-10T10:00:00.000Z"
+    }
+  ]
+}
