@@ -41,7 +41,6 @@ export default function InicioScreen() {
       contentContainerStyle={styles.content}
       showsVerticalScrollIndicator={false}
     >
-      {/* Encabezado / Identidad visual y bienvenida */}
       <View style={styles.heroCard}>
         <View style={styles.brandRow}>
           <View style={styles.logoBadge}>
@@ -81,7 +80,6 @@ export default function InicioScreen() {
         </View>
       </View>
 
-      {/* Próxima hora médica */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Tu próxima hora médica</Text>
 
@@ -158,7 +156,6 @@ export default function InicioScreen() {
         )}
       </View>
 
-      {/* Accesos rápidos */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Accesos rápidos</Text>
         <View style={styles.quickGrid}>
@@ -209,7 +206,6 @@ export default function InicioScreen() {
         </View>
       </View>
 
-      {/* Especialidades destacadas */}
       <View style={styles.section}>
         <View style={styles.sectionHeaderRow}>
           <Text style={styles.sectionTitle}>Especialidades disponibles</Text>

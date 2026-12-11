@@ -197,7 +197,6 @@ export default function ReservarScreen() {
         keyboardShouldPersistTaps="handled"
         showsVerticalScrollIndicator={false}
       >
-        {/* Resumen del profesional */}
         <View style={styles.doctorCard}>
           <Image
             source={{ uri: profesional.imagen }}
@@ -213,7 +212,6 @@ export default function ReservarScreen() {
           </View>
         </View>
 
-        {/* Paso 1: Fecha de atención */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>1. Fecha de atención</Text>
           <ScrollView
@@ -262,7 +260,6 @@ export default function ReservarScreen() {
           </ScrollView>
         </View>
 
-        {/* Paso 2: Horario disponible */}
         <View style={styles.section}>
           <View style={styles.sectionHeaderRow}>
             <Text style={styles.sectionTitle}>2. Horario disponible</Text>
@@ -321,7 +318,6 @@ export default function ReservarScreen() {
           )}
         </View>
 
-        {/* Paso 3: Datos del paciente */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>3. Datos del paciente</Text>
 
@@ -389,7 +385,6 @@ export default function ReservarScreen() {
           </View>
         </View>
 
-        {/* Botón de confirmación */}
         <Pressable
           style={({ pressed }) => [
             styles.primaryButton,

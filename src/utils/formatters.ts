@@ -78,6 +78,7 @@ export function formatearRut(valor: string): string {
   return `${cuerpoConPuntos}-${dv}`;
 }
 
+// Valida el digito verificador de un RUT chileno a travez del algoritmo del modulo 11
 export function validarRut(rut: string): boolean {
   const limpio = rut.replace(/[^0-9kK]/g, "").toUpperCase();
   if (limpio.length < 8 || limpio.length > 9) return false;

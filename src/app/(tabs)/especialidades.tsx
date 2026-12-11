@@ -73,7 +73,6 @@ export default function EspecialidadesScreen() {
 
   return (
     <View style={styles.screen}>
-      {/* Buscador y filtros */}
       <View style={styles.controlsContainer}>
         <View style={styles.searchBox}>
           <Ionicons
@@ -177,7 +176,6 @@ export default function EspecialidadesScreen() {
         </View>
       </View>
 
-      {/* Lista de profesionales */}
       <FlatList
         data={profesionalesFiltrados}
         keyExtractor={(item) => item.id}
